@@ -41,7 +41,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="updated">Prayer Time Offline (Namoz Vaqti) &middot; last updated 21 October 2026</p>
+<p class="updated">Prayer Time Offline (Namoz Vaqti) &middot; last updated 11 December 2026</p>
 
 <p class="lede">
   The app has no account to sign into and no advertising. Prayer times are still worked
@@ -64,11 +64,12 @@
   narrowest form of this we could build, and the rest of this page is the detail.
 </p>
 
-<h2>Your location never leaves the device</h2>
+<h2>Your location is never sent to us</h2>
 <p>
   Prayer times and the qibla direction are geometry: both are calculated from your
   latitude and longitude and the position of the sun, entirely on your device. Your
-  coordinates are stored only on the phone, in the app's own storage.
+  coordinates are stored on the phone, in the app's own storage, and in the phone's own
+  backup (Google or iCloud) if that is turned on.
 </p>
 <p>
   Your coordinates and your city are <strong>never</strong> included in anything the app
@@ -84,9 +85,7 @@
   That was wrong: by default Google Analytics keeps the nearest city, and it did so for
   this app until 6 October 2026, when we switched that off. Since then only the country
   is kept. The same switch also stopped Analytics recording the device model and the exact
-  system version with usage; crash reports still carry them. It is listed as
-  &ldquo;approximate location&rdquo; on this
-  app&rsquo;s Google Play data safety page for exactly this reason.
+  system version with usage; crash reports still carry them.
 </p>
 <p>
   You can turn location off altogether and pick a city from a built-in list instead. The
@@ -146,12 +145,12 @@
 <p>
   The app creates an <strong>anonymous</strong> sign-in with no name, email or password
   behind it. It exists for one reason: so that one phone crashing forty times can be told
-  apart from forty phones crashing once. It cannot be traced back to you, and deleting
-  the app ends it.
+  apart from forty phones crashing once. It is created whether or not Send diagnostics is
+  on. It cannot be traced back to you, and deleting the app ends it.
 </p>
 <p>
-  <strong>No advertising identifier is collected.</strong> The part of the analytics
-  software that would read it is not included in the app at all, and there is no
+  <strong>No advertising identifier is collected.</strong> Collecting it is switched off,
+  the app does not hold the permission needed to read it, and there is no
   advertising, no ad network and no cross-app or cross-site tracking of any kind.
 </p>
 
@@ -206,7 +205,7 @@
 <footer>
   Prayer times are computed from the sun's astronomical position. Like any timetable this
   rests on a convention &mdash; please check it against the times your local mosque
-  publishes.
+  publishes. See also the <a href="terms.html">terms of service</a>.
 </footer>
 </main>
 </body>
